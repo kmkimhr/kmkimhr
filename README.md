@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 김경민 (KimKyungMin)
 
-<!--
-**kmkimhr/kmkimhr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**백엔드 / 서버 개발 · 데이터 파이프라인 · 풀스택**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 경력
+
+### 플랫에스 · `2021.03 ~ 재직중` · 대리
+
+**1. 효성ITX, 웹 크롤링 자동화 시스템 구축** `2021.04 ~ 2021.12`
+> Flask·Selenium 크롤러와 Chrome Extension으로 500여 개 사이트 데이터를 자동 수집하고 Spring Batch로 주기적 크롤링을 자동화. 수집 데이터를 Elasticsearch에 색인해 이미지 포함 검색 서비스를 제공.
+
+**2. 이투스 링커, 검색 시스템 구축** `2022.01 ~ 2022.04`
+> 멘토/멘티 매칭 서비스 "링커"의 검색 시스템을 Java·Elasticsearch로 구축. Kibana 대시보드와 함께 게시물 검색·일일 인기검색어 서비스를 제공.
+
+**3. 이투스 에듀 (겸직), 온·오프라인 유저 행동 데이터 수집 및 데이터 파이프라인 구축** `2022.05 ~ 2023.12`
+> GTM·Matomo로 로그인/비로그인 유저 행동 데이터를 수집하고 AWS Glue·Airflow·S3 기반 데이터 파이프라인을 구축. Superset BI 대시보드로 신규 서비스·이벤트별 사업 성과 측정을 지원.
+
+**4. Pagoda, 삼성DS 사내 영어 수강신청 사이트 리뉴얼** `2024.01 ~ 2024.05`
+> Spring·JSP 풀스택 개발로 삼성DS 사내 영어 수강신청 사이트(samsungds.npagoda.com)를 구버전에서 신규 버전으로 개편.
+
+**5. MatchNow, 인도 온라인 화상수업 서비스 개발** `2024.05 ~`
+> Sendbird 영상통화를 AWS Chime 기반으로 내재화하고 셀프/1:1 수업 녹화·인코딩(ffmpeg)과 웹소켓 통화 서비스를 개발. 외부 솔루션 대비 60분당 단가 **90% 절감(4140원 → 411원)** 및 녹음본 자체 관리 구조를 구현.
+
+### 외주개발 · `2024.12 ~ 2025.03` · 1인 개발
+
+**1. 웨딩홀 계약 중개 웹사이트 제작**
+> Node.js로 서울/경기 웨딩홀 계약 중개 웹사이트를 1인 개발. 인프라 전반 구축과 카카오톡·SMS 메시지 연동을 구현.
